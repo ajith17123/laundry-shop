@@ -1,0 +1,208 @@
+.store-sec {
+    background-color: #fafbfc; 
+    font-family: 'Poppins', sans-serif;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+.store-sec .store-title {
+    font-size: 3.2rem;
+    font-weight: 800;
+    color: #2c3e50; 
+    line-height: 1.2;
+}
+.store-sec .highlight-text {
+    color: #ffb703; 
+    position: relative;
+    display: inline-block;
+}
+.store-sec .store-sub-title {
+    font-size: 1.1rem;
+    color: #64748b;
+    font-weight: 500;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+.store-sec .store-search-box {
+    display: flex;
+    align-items: center;
+    background-color: #ffffff;
+    border-radius: 50px; 
+    padding: 8px 10px 8px 20px;
+    border: 1px solid #e2e8f0;
+    max-width: 480px;
+    margin-bottom: 30px;
+}
+.store-sec .search-left-icon {
+    font-size: 1.3rem;
+    color: #2c3e50; 
+    margin-right: 12px;
+    display: flex;
+    align-items: center;
+}
+.store-sec .search-custom {
+    width: 100%;
+    border: none;
+    font-size: 1rem;
+    color: #4a5568;
+    background: transparent;
+    font-weight: 500;
+    cursor: pointer;
+    padding-right: 40px;
+}
+.store-sec .search-submit-btn {
+    background-color: #ffb703;
+    border: none;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #2c3e50;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.store-sec .search-submit-btn:hover {
+    background-color: #e5a100;
+    transform: scale(1.05);
+}
+.store-sec .store-trust-badge {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.store-sec .badge-tick-icon {
+    width: 22px;
+    height: 22px;
+    background-color: #ffb703; 
+    color: #2c3e50;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    font-weight: 900;
+}
+.store-sec .badge-txt {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #2c3e50;
+}
+.store-sec .store-img-wrapper {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+}
+.store-sec .store-hero-vector {
+    border-radius: 30px;
+    max-height: 460px;
+    width: 100%;
+    object-fit: cover;
+}
+.store-sec .franchise-floating-tag {
+    position: absolute;
+    bottom: 20px;
+    left: 8%;
+    background-color: #2c3e50; 
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.88rem;
+    padding: 12px 24px;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+
+.stores-grid {
+    background-color: #fafbfc; 
+    font-family: 'Poppins', sans-serif;
+}
+.stores-grid .grid-main-title {
+    font-size: 2.8rem;
+    font-weight: 800;
+    color: #2c3e50; 
+}
+.stores-grid .highlight-text {
+    color: #ffb703; 
+    position: relative;
+    display: inline-block;
+}
+.stores-grid .grid-sub-title {
+    font-size: 1rem;
+    color: #64748b;
+    max-width: 700px;
+    margin-top: 15px;
+    line-height: 1.6;
+}
+.stores-grid .store-card {
+    background-color: #ffffff;
+    border-radius: 20px; 
+    border: 1px solid #e2e8f0;
+    padding: 30px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    transition: all 0.3s ease;
+}
+.stores-grid .store-card:hover {
+    transform: translateY(-5px);
+}
+.stores-grid .card-store-name {
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: #2c3e50;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+.stores-grid .card-y {
+    position: relative;
+    padding-top: 15px;
+    margin-bottom: 25px;
+    flex-grow: 1; 
+}
+.stores-grid .card-store-address {
+    font-size: 0.92rem;
+    color: #4a5568;
+    line-height: 1.6;
+    margin: 0;
+}
+.stores-grid .card-btns-group {
+    margin-top: auto; 
+}
+.stores-grid .btn-prod {
+    width: 100%;
+    background-color: #ffb703; 
+    color: #2c3e50;
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-align: center;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.stores-grid .btn-prod:hover {
+    background-color: #e5a100;
+    transform: scale(1.01);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+

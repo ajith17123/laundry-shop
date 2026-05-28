@@ -1,0 +1,99 @@
+.signup-sec {
+    background-color: #f4f7f6; 
+    font-family: 'Poppins', sans-serif;
+    min-height: 90vh; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.signup-sec .signup-card-box {
+    width: 100%;
+    max-width: 460px; 
+    background-color: #ffffff !important; 
+    padding: 45px 35px;
+    border-radius: 20px; 
+    border: 1px solid #e2e8f0;
+}
+.signup-sec .login-title {
+    font-size: 1.9rem;
+    font-weight: 800;
+    color: #2c3e50; 
+    text-transform: capitalize;
+    letter-spacing: -0.01em;
+    position: relative;
+    margin-bottom: 35px;
+}
+.signup-sec .login-label-custom {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #4a5568; 
+    text-transform: uppercase;
+    margin-bottom: 6px;
+    letter-spacing: 0.03em;
+    display: inline-block;
+}
+.signup-sec .login-control-custom {
+    width: 100%;
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px; 
+    padding: 12px 16px;
+    font-size: 0.92rem;
+    color: #1e293b;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+.signup-sec .login-submit-btn {
+    width: 100%;
+    background-color: #00b4d8; 
+    color: #ffffff;
+    border: none;
+    font-size: 1rem;
+    font-weight: 700;
+    padding: 14px;
+    border-radius: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+.signup-sec .login-submit-btn:hover {
+    background-color: #0077b6; 
+    transform: translateY(-2px);
+}
+.signup-sec .login-footer-links .alt-txt {
+    font-size: 0.88rem;
+    color: #64748b;
+    font-weight: 500;
+}
+.signup-sec .signup-redirect-link {
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: #00b4d8 !important; 
+    text-decoration: none !important;
+    transition: color 0.2s ease;
+}
+.signup-sec .signup-redirect-link:hover {
+    color: #0077b6 !important; 
+    text-decoration: underline !important;
+}
+
+@media (max-width: 768px) {
+    .signup-sec {
+        padding: 40px 15px !important;
+        min-height: auto; 
+    }
+    .signup-sec .signup-card-box {
+        padding: 35px 20px; 
+        border-radius: 16px;
+    }
+    .signup-sec .login-title {
+        font-size: 1.6rem;
+    }
+}
+
+
+
+
+
